@@ -19,6 +19,8 @@ only. `orders` calls `inventory` over HTTP through a **fault-injecting proxy**, 
 drops connections or swallows requests. Each test checks what the user saw *and* what really happened in
 inventory.
 
+## At a glance
+
 | | |
 | --- | --- |
 | **System under test** | own services `orders` and `inventory`, with idempotency keys, retries, timeouts and a circuit breaker |
