@@ -1,15 +1,15 @@
 PASS
-ok  	github.com/NailKarimov/go-testing/breaker	0.004s
+ok  	github.com/NailKarimov/go-testing/breaker	0.006s
 ?   	github.com/NailKarimov/go-testing/chaos	[no test files]
 ?   	github.com/NailKarimov/go-testing/cmd/inventory	[no test files]
 ?   	github.com/NailKarimov/go-testing/cmd/orders	[no test files]
 goos: linux
 goarch: amd64
 pkg: github.com/NailKarimov/go-testing/inventory
-cpu: AMD EPYC 9V74 80-Core Processor                
-BenchmarkReserve-4   	 1245331	      1018 ns/op	     537 B/op	       6 allocs/op
-BenchmarkHandler-4   	  301570	      3963 ns/op	    8290 B/op	      42 allocs/op
+cpu: Intel(R) Xeon(R) 6975P-C
+BenchmarkReserve-4   	 1283295	       838.2 ns/op	     533 B/op	       6 allocs/op
+BenchmarkHandler-4   	  256782	      3935 ns/op	    8291 B/op	      42 allocs/op
 PASS
-ok  	github.com/NailKarimov/go-testing/inventory	2.487s
+ok  	github.com/NailKarimov/go-testing/inventory	2.124s
 PASS
-ok  	github.com/NailKarimov/go-testing/orders	0.003s
+ok  	github.com/NailKarimov/go-testing/orders	0.002s
