@@ -6,10 +6,10 @@ ok  	github.com/NailKarimov/go-testing/breaker	0.004s
 goos: linux
 goarch: amd64
 pkg: github.com/NailKarimov/go-testing/inventory
-cpu: AMD EPYC 9V45 96-Core Processor                
-BenchmarkReserve-4   	 1328438	       819.8 ns/op	     527 B/op	       6 allocs/op
-BenchmarkHandler-4   	  405559	      2948 ns/op	    8291 B/op	      42 allocs/op
+cpu: Intel(R) Xeon(R) 6975P-C
+BenchmarkReserve-4   	 1356415	       849.6 ns/op	     524 B/op	       6 allocs/op
+BenchmarkHandler-4   	  253022	      4060 ns/op	    8291 B/op	      42 allocs/op
 PASS
-ok  	github.com/NailKarimov/go-testing/inventory	2.310s
+ok  	github.com/NailKarimov/go-testing/inventory	2.432s
 PASS
 ok  	github.com/NailKarimov/go-testing/orders	0.003s
