@@ -7,9 +7,9 @@ goos: linux
 goarch: amd64
 pkg: github.com/NailKarimov/go-testing/inventory
 cpu: AMD EPYC 7763 64-Core Processor                
-BenchmarkReserve-4   	 1000000	      1220 ns/op	     577 B/op	       6 allocs/op
-BenchmarkHandler-4   	  222402	      5376 ns/op	    8290 B/op	      42 allocs/op
+BenchmarkReserve-4   	 1000000	      1285 ns/op	     576 B/op	       6 allocs/op
+BenchmarkHandler-4   	  217134	      5502 ns/op	    8290 B/op	      42 allocs/op
 PASS
-ok  	github.com/NailKarimov/go-testing/inventory	2.539s
+ok  	github.com/NailKarimov/go-testing/inventory	2.691s
 PASS
 ok  	github.com/NailKarimov/go-testing/orders	0.004s
